@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhawna | SOC Analyst CV</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0f1923;
+    --paper: #f5f3ee;
+    --accent: #1a3a5c;
+    --accent2: #c0392b;
+    --rule: #d0ccc4;
+    --muted: #6b6460;
+    --highlight: #e8f0f8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #e8e5df;
+    font-family: 'IBM Plex Sans', sans-serif;
+    color: var(--ink);
+    min-height: 100vh;
+    padding: 2rem 1rem;
+  }
+
+  .page {
+    background: var(--paper);
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 3rem 3.5rem;
+    box-shadow: 0 4px 40px rgba(0,0,0,0.15), 0 1px 4px rgba(0,0,0,0.1);
+    position: relative;
+  }
+
+  /* Accent bar top */
+  .page::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, var(--accent) 0%, var(--accent) 70%, var(--accent2) 100%);
+  }
+
+  /* ── HEADER ── */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 1.6rem;
+    border-bottom: 2px solid var(--accent);
+    margin-bottom: 1.8rem;
+  }
+
+  .header-left h1 {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    color: var(--accent);
+    line-height: 1;
+  }
+
+  .header-left .title-tag {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent2);
+    margin-top: 0.4rem;
+    display: block;
+  }
+
+  .header-right {
+    text-align: right;
+    font-size: 0.78rem;
+    line-height: 1.9;
+    color: var(--muted);
+    font-family: 'IBM Plex Mono', monospace;
+  }
+
+  .header-right a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  /* ── SECTION ── */
+  .section {
+    margin-bottom: 1.8rem;
+  }
+
+  .section-title {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--accent2);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 0.35rem;
+    margin-bottom: 1rem;
+  }
+
+  /* ── SUMMARY ── */
+  .summary p {
+    font-size: 0.87rem;
+    line-height: 1.75;
+    color: var(--ink);
+  }
+
+  /* ── EXPERIENCE ── */
+  .job {
+    margin-bottom: 1.3rem;
+  }
+
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.15rem;
+  }
+
+  .job-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .job-date {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .job-company {
+    font-size: 0.78rem;
+    color: var(--accent);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    font-family: 'IBM Plex Mono', monospace;
+    letter-spacing: 0.04em;
+  }
+
+  .job ul {
+    padding-left: 1.1rem;
+  }
+
+  .job li {
+    font-size: 0.83rem;
+    line-height: 1.65;
+    color: #2a2a2a;
+    margin-bottom: 0.25rem;
+  }
+
+  /* ── PROJECTS ── */
+  .project {
+    margin-bottom: 1.1rem;
+    padding: 0.8rem 1rem;
+    background: var(--highlight);
+    border-left: 3px solid var(--accent);
+  }
+
+  .project-title {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 0.3rem;
+  }
+
+  .project-meta {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.68rem;
+    color: var(--accent2);
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.05em;
+  }
+
+  .project p {
+    font-size: 0.82rem;
+    line-height: 1.6;
+    color: #2a2a2a;
+  }
+
+  /* ── EDUCATION ── */
+  .edu-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.55rem;
+  }
+
+  .edu-left .degree {
+    font-size: 0.87rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .edu-left .institute {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-top: 0.05rem;
+    font-family: 'IBM Plex Mono', monospace;
+  }
+
+  .edu-date {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  /* ── SKILLS GRID ── */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .skill-group h4 {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.45rem;
+    font-weight: 500;
+  }
+
+  .skill-group ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .skill-group li {
+    font-size: 0.8rem;
+    line-height: 1.7;
+    color: #2a2a2a;
+    padding-left: 0.8rem;
+    position: relative;
+  }
+
+  .skill-group li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--accent2);
+    font-size: 0.7rem;
+  }
+
+  /* ── TWO-COL LAYOUT ── */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  /* ── PRINT ── */
+  @media print {
+    body { background: white; padding: 0; }
+    .page { box-shadow: none; padding: 2cm; }
+    .page::before { display: none; }
+  }
+
+  @media (max-width: 640px) {
+    .page { padding: 2rem 1.4rem; }
+    .header { flex-direction: column; gap: 1rem; }
+    .header-right { text-align: left; }
+    .skills-grid { grid-template-columns: 1fr 1fr; }
+    .two-col { grid-template-columns: 1fr; gap: 0; }
+    .job-header { flex-direction: column; }
+    .edu-row { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-left">
+      <h1>Bhawna</h1>
+      <span class="title-tag">SOC Analyst &nbsp;·&nbsp; Cybersecurity Professional</span>
+    </div>
+    <div class="header-right">
+      Ratgal, Sector 7, Kurukshetra, Haryana<br>
+      +91 99920 86452<br>
+      <a href="mailto:bhawna301997rani@gmail.com">bhawna301997rani@gmail.com</a><br>
+      <a href="https://linkedin.com/in/bhawna-rani-32799a249" target="_blank">linkedin.com/in/bhawna-rani-32799a249</a>
+    </div>
+  </div>
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <div class="section summary">
+    <div class="section-title">Professional Summary</div>
+    <p>
+      MCA graduate specialising in Cybersecurity and IT Networking, with hands-on experience in 
+      Vulnerability Analysis, Penetration Testing, and SQL Injection mitigation. Backed by over 
+      4 years of real-world IT operations experience in a high-volume corporate environment, 
+      demonstrating data discipline, process adherence, and documentation rigour — core competencies 
+      for Security Operations Centre (SOC) work. Seeking an entry-level SOC Analyst role where 
+      technical skills in threat detection, incident monitoring, and security analysis can contribute 
+      to organisational cyber resilience.
+    </p>
+  </div>
+
+  <!-- PROJECTS — placed high for ATS & human impact -->
+  <div class="section">
+    <div class="section-title">Key Projects</div>
+
+    <div class="project">
+      <div class="project-title">SQL Injection Vulnerability Detection &amp; Mitigation</div>
+      <div class="project-meta">MCA Final Year Project &nbsp;·&nbsp; Kurukshetra University &nbsp;·&nbsp; 2024–25</div>
+      <p>
+        Designed and implemented a security assessment framework to identify and mitigate SQL Injection 
+        vulnerabilities in web applications. Mapped attack vectors, performed controlled penetration 
+        testing, applied input validation and parameterised query defences, and documented findings in 
+        a structured remediation report. Demonstrated understanding of OWASP Top 10 vulnerability 
+        categories and web application security principles.
+      </p>
+    </div>
+
+    <div class="project">
+      <div class="project-title">Network Security Configuration — CCNA-Based Lab Environment</div>
+      <div class="project-meta">Internship Project &nbsp;·&nbsp; NS3EDU &nbsp;·&nbsp; 2024</div>
+      <p>
+        Configured and secured network environments using CCNA principles. Set up and managed 
+        Kali Linux-based security testing environments. Conducted controlled network vulnerability 
+        assessments and practised foundational intrusion detection scenarios.
+      </p>
+    </div>
+  </div>
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">Professional Experience</div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Typist / Administrative Associate</span>
+        <span class="job-date">Nov 2025 – Feb 2026</span>
+      </div>
+      <div class="job-company">KAUSHIK CLASSES &nbsp;·&nbsp; Kurukshetra</div>
+      <ul>
+        <li>Maintained accurate documentation and managed administrative data workflows with zero error tolerance.</li>
+        <li>Diagnosed and resolved software issues independently, reducing operational downtime.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Customer Support Executive</span>
+        <span class="job-date">Jul 2025 – Nov 2025</span>
+      </div>
+      <div class="job-company">JST OUTSOURCING PVT. LTD.</div>
+      <ul>
+        <li>Trained new team members on customer service protocols and internal software tools, improving onboarding efficiency.</li>
+        <li>Collaborated with management to identify and resolve service delivery bottlenecks, contributing to team performance improvement.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Cyber Security Intern</span>
+        <span class="job-date">Jan 2025 – Feb 2025</span>
+      </div>
+      <div class="job-company">CODTECH IT SOLUTIONS</div>
+      <ul>
+        <li>Conducted Vulnerability Analysis and Penetration Testing on live web applications, identifying and documenting active security risks.</li>
+        <li>Applied Cryptography principles and practised controlled password security testing using industry-standard tools.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">IT Networking &amp; Cyber Security Intern</span>
+        <span class="job-date">Jun 2024 – Jul 2024</span>
+      </div>
+      <div class="job-company">NS3EDU</div>
+      <ul>
+        <li>Developed and documented a project on SQL Injection vulnerability mitigation for web-facing systems.</li>
+        <li>Performed network configurations following CCNA principles; managed Kali Linux security environments.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Computer Operator</span>
+        <span class="job-date">Apr 2020 – Jun 2024</span>
+      </div>
+      <div class="job-company">SUZUKI MOTORCYCLES PVT. LTD. &nbsp;·&nbsp; Kurukshetra</div>
+      <ul>
+        <li>Managed sensitive dealership data through DMS software — maintaining integrity across retail transactions, warranty documentation, and insurance records for a high-volume corporate environment over 4+ years.</li>
+        <li>Handled confidential JPS/BTL claims and managed professional correspondence, demonstrating consistent data accountability and operational reliability.</li>
+        <li>Identified and resolved data entry discrepancies, supporting system accuracy and audit readiness.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- EDUCATION + CERTIFICATIONS side by side -->
+  <div class="two-col">
+    <div class="section">
+      <div class="section-title">Education</div>
+
+      <div class="edu-row">
+        <div class="edu-left">
+          <div class="degree">MCA — Master of Computer Applications</div>
+          <div class="institute">Kurukshetra University</div>
+        </div>
+        <div class="edu-date">2023 – 2025</div>
+      </div>
+
+      <div class="edu-row">
+        <div class="edu-left">
+          <div class="degree">Computer Operator &amp; Programming Assistant</div>
+          <div class="institute">Govt. ITI Women, Kurukshetra</div>
+        </div>
+        <div class="edu-date">2021 – 2022</div>
+      </div>
+
+      <div class="edu-row">
+        <div class="edu-left">
+          <div class="degree">B.Com (Computer Applications)</div>
+          <div class="institute">Kurukshetra University</div>
+        </div>
+        <div class="edu-date">2017 – 2020</div>
+      </div>
+
+      <div class="edu-row">
+        <div class="edu-left">
+          <div class="degree">12th &amp; 10th — Haryana Board</div>
+          <div class="institute">Kurukshetra</div>
+        </div>
+        <div class="edu-date">2014 – 2017</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Certifications &amp; Training</div>
+      <div class="edu-row">
+        <div class="edu-left">
+          <div class="degree">Cyber Security Internship</div>
+          <div class="institute">Codtech IT Solutions</div>
+        </div>
+        <div class="edu-date">2025</div>
+      </div>
+      <div class="edu-row">
+        <div class="edu-left">
+          <div class="degree">IT Networking &amp; Cyber Security</div>
+          <div class="institute">NS3EDU</div>
+        </div>
+        <div class="edu-date">2024</div>
+      </div>
+      <div class="edu-row">
+        <div class="edu-left">
+          <div class="degree">CCNA Fundamentals (Applied)</div>
+          <div class="institute">NS3EDU Project Work</div>
+        </div>
+        <div class="edu-date">2024</div>
+      </div>
+      <br>
+      <div style="font-size:0.75rem; color:var(--muted); font-family:'IBM Plex Mono',monospace; font-style:italic;">
+        ※ TryHackMe / Google Cybersecurity cert<br>
+        &nbsp;&nbsp;(in progress — add when completed)
+      </div>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section">
+    <div class="section-title">Technical Skills</div>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h4>Security &amp; SOC</h4>
+        <ul>
+          <li>Security Monitoring</li>
+          <li>Incident Triage</li>
+          <li>Vulnerability Analysis</li>
+          <li>Penetration Testing</li>
+          <li>Threat Detection</li>
+          <li>Web App Security</li>
+          <li>OWASP Top 10</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h4>Networking &amp; Tools</h4>
+        <ul>
+          <li>IT Networking (CCNA)</li>
+          <li>Kali Linux</li>
+          <li>SQL Injection Testing</li>
+          <li>Cryptography</li>
+          <li>Network Configuration</li>
+          <li>Password Security</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h4>IT Operations</h4>
+        <ul>
+          <li>DMS Software</li>
+          <li>Database Management</li>
+          <li>Cloud Computing</li>
+          <li>Documentation</li>
+          <li>Team Training</li>
+          <li>Technical Support</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
